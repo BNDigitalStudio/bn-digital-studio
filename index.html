@@ -151,7 +151,7 @@
             votre activité et votre entreprise.
         </p>
 
-        <img src="publicite.jfif.jfif"
+        <img src="image/publicite.jfif.jfif"
              alt="Publicité BN Digital Studio">
 
         <br>
@@ -160,7 +160,46 @@
            href="https://wa.me/261321882981"
            target="_blank">
             CONTACTER SUR WHATSAPP
-        </a>
+        </a><h2>PASSER UNE COMMANDE</h2>
+
+<form id="commande">
+    <p>Ton nom :</p>
+    <input type="text" id="nom" placeholder="Entre ton nom" required>
+
+    <p>Choisis ton service :</p>
+    <select id="service" required>
+        <option value="">Choisir un service</option>
+        <option>Design Instagram</option>
+        <option>Affiche publicitaire</option>
+        <option>Création de logo</option>
+        <option>Design professionnel</option>
+    </select>
+
+    <p>Décris ta demande :</p>
+    <textarea id="details" placeholder="Explique ce que tu souhaites..." required></textarea>
+
+    <button type="submit">ENVOYER MA COMMANDE</button>
+</form>
+
+<script>
+document.getElementById("commande").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const nom = document.getElementById("nom").value;
+    const service = document.getElementById("service").value;
+    const details = document.getElementById("details").value;
+
+    const message = "Bonjour BN DIGITAL STUDIO !"
+        + "\nNom : " + nom
+        + "\nService : " + service
+        + "\nDemande : " + details;
+
+    window.open(
+        "https://wa.me/261321882981?text=" + encodeURIComponent(message),
+        "_blank"
+    );
+});
+</script>
     </div>
 
     <section id="services">
