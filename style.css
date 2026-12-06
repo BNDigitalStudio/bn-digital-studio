@@ -1,0 +1,108 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5f9;
+    color: #222;
+}
+
+header {
+    background: #101a35;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    color: #e5bd65;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin: 12px;
+}
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e5bd65;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#accueil {
+    background: #ffffff;
+    padding: 100px 20px;
+}
+
+#accueil h2 {
+    color: #101a35;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#accueil p {
+    margin-bottom: 30px;
+}
+
+.bouton {
+    background: #e5bd65;
+    color: #101a35;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+#services {
+    background: #f4f5f9;
+}
+
+#services h2,
+#contact h2 {
+    color: #101a35;
+    margin-bottom: 30px;
+}
+
+.service {
+    background: white;
+    padding: 30px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #00000012;
+}
+
+.service h3 {
+    color: #b58b35;
+    margin-bottom: 12px;
+}
+
+#contact {
+    background: white;
+}
+
+footer {
+    background: #101a35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
