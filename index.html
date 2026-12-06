@@ -189,7 +189,37 @@
 #commande button:hover {
     background: #E5C66F;
 }
-</style>
+/* CARTES DES SERVICES */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.service {
+    background: #101B35;
+    color: white;
+    padding: 25px;
+    border: 1px solid #C9A44C;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-6px);
+}
+
+.service h3 {
+    color: #D6B65D;
+    margin-bottom: 15px;
+}
+
+.service p {
+    line-height: 1.6;
+}</style>
 </head>
 
 <body>
